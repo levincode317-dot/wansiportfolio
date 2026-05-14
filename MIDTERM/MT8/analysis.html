@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Docs</title>
+
+<style>
+.style1 header{padding:20px;background:#2196f3;color:white}
+.style1 nav ul{list-style:none;padding:0}
+.style1 nav li{margin:5px;padding:10px;background:#64b5f6;cursor:pointer}
+.style1 main{display:flex}
+.style1 section{padding:20px;flex:2}
+.style1 aside{padding:15px;flex:1;background:#bbdefb}
+.style1 footer{text-align:center;padding:10px;background:#1976d2;color:white}
+.style1{font-family:Arial;background:#e3f2fd;margin:0}
+
+.style2 header{padding:20px;background:#333;color:white}
+.style2 nav ul{list-style:none;padding:0}
+.style2 nav li{margin:5px;padding:10px;background:#555;color:white;cursor:pointer}
+.style2 main{display:flex}
+.style2 section{padding:20px;flex:2}
+.style2 aside{padding:15px;flex:1;background:#444}
+.style2 footer{text-align:center;padding:10px;background:black;color:white}
+.style2{font-family:Verdana;background:#121212;color:white;margin:0}
+
+.style3 header{padding:20px;background:#4caf50;color:white}
+.style3 nav ul{list-style:none;padding:0}
+.style3 nav li{margin:5px;padding:10px;background:#81c784;cursor:pointer}
+.style3 main{display:flex}
+.style3 section{padding:20px;flex:2}
+.style3 aside{padding:15px;flex:1;background:#c8e6c9}
+.style3 footer{text-align:center;padding:10px;background:#388e3c;color:white}
+.style3{font-family:Tahoma;background:#e8f5e9;margin:0}
+
+.style4 header{padding:20px;background:orange;color:white}
+.style4 nav ul{list-style:none;padding:0}
+.style4 nav li{margin:5px;padding:10px;background:pink;cursor:pointer}
+.style4 main{display:flex}
+.style4 section{padding:20px;flex:2}
+.style4 aside{padding:15px;flex:1;background:lightyellow}
+.style4 footer{text-align:center;padding:10px;background:purple;color:white}
+.style4{font-family:Comic Sans MS;background:#fff3e0;margin:0}
+</style>
+
+</head>
+<body class="style1">
+
+<header>
+<h1>Welcome to My Homepage</h1>
+<p>Use the menu to select different Stylesheets</p>
+</header>
+
+<main>
+<nav>
+<ul>
+<li onclick="setStyle('style1')">Stylesheet 1</li>
+<li onclick="setStyle('style2')">Stylesheet 2</li>
+<li onclick="setStyle('style3')">Stylesheet 3</li>
+<li onclick="setStyle('style4')">Stylesheet 4</li>
+<li onclick="setStyle('')">No Stylesheet</li>
+</ul>
+</nav>
+
+<section>
+<h2>Same Page Different Stylesheets</h2>
+<p>This is a demonstration of how different stylesheets can change the layout of your HTML page.</p>
+
+<p>
+<a onclick="setStyle('style1')">Stylesheet1</a>,
+<a onclick="setStyle('style2')">Stylesheet2</a>,
+<a onclick="setStyle('style3')">Stylesheet3</a>,
+<a onclick="setStyle('style4')">Stylesheet4</a>
+</p>
+
+<h3>No Styles</h3>
+<p>Click here: <a onclick="setStyle('')">No Stylesheet</a></p>
+</section>
+
+<aside>
+<h3>Side-Bar</h3>
+<p>Lorem ipsum dolor sit amet...</p>
+</aside>
+</main>
+
+<footer>
+<p>Lorem ipsum dolor sit amet...</p>
+</footer>
+
+<script>
+function setStyle(style){
+document.body.className=style
+}
+</script>
+
+</body>
+</html>

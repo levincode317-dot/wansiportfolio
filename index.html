@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Levin Pangilinan - Portfolio</title>
+
+<style>
+body {
+  background: #1a1a1a;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background: #2a2a2a;
+  padding: 1rem 0;
+  border-bottom: 2px solid #444;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4a90e2;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+nav a:hover {
+  background: #444;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+  background: linear-gradient(to bottom, #2a2a2a, #1a1a1a);
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #4a90e2;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #cccccc;
+  margin-bottom: 20px;
+}
+
+.location {
+  color: #4a90e2;
+  margin-bottom: 30px;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #4a90e2;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #357abd;
+}
+
+/* Main Content */
+main {
+  padding: 40px 0;
+}
+
+.section {
+  margin-bottom: 60px;
+}
+
+.section h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffffff;
+  border-bottom: 2px solid #4a90e2;
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #4a90e2;
+}
+
+/* Cards */
+.card {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.about-card {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.education-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+.edu-item {
+  background: #333;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 3px solid #4a90e2;
+}
+
+/* Languages */
+.languages {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.lang-item {
+  text-align: center;
+}
+
+.lang-item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid #4a90e2;
+  margin-bottom: 8px;
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.project-card:hover {
+  border-color: #4a90e2;
+}
+
+.project-card h4 {
+  color: #4a90e2;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.project-card p {
+  color: #cccccc;
+  font-size: 0.9rem;
+}
+
+/* Lists */
+.list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.list-item {
+  background: #333;
+  padding: 12px;
+  border-radius: 4px;
+  border-left: 2px solid #4a90e2;
+}
+
+/* Contact */
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.contact-link {
+  display: inline-block;
+}
+
+.contact-link img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #4a90e2;
+  transition: border-color 0.3s ease;
+}
+
+.contact-link:hover img {
+  border-color: #357abd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero img {
+    width: 140px;
+    height: 140px;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  .languages {
+    gap: 20px;
+  }
+
+  .lang-item img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 15px;
+  }
+
+  .hero {
+    padding: 60px 15px 40px;
+  }
+
+  .section h2 {
+    font-size: 1.6rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">PORTFOLIO</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <img src="images/levin.jpg" alt="Levin Pangilinan">
+    <h1>Levin Arjhon Pangilinan</h1>
+    <p>Web Developer & Designer</p>
+    <div class="location">📍 Sta. Lucia, Sta. Ana, Pampanga, Philippines</div>
+    <a href="#projects" class="cta-btn">View My Work</a>
+  </div>
+</section>
+
+<main>
+  <div class="container">
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+
+      <div class="card about-card">
+        <p>
+          I am Levin Arjhon Pangilinan, from Sta. Lucia, Sta. Ana, Pampanga.
+          I love riding my motorcycle and exploring new places. I enjoy spending time with my loved ones.
+        </p>
+
+        <h3>What I Believe In</h3>
+        <div class="list-grid">
+          <div class="list-item">Think what you want, you'll get what you want.</div>
+          <div class="list-item">Keep doing what you want to do, be you.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Education</h3>
+        <div class="education-card">
+          <div class="edu-item">
+            <strong>Elementary School</strong><br>
+            Saint Mary Angels College of Pampanga
+          </div>
+          <div class="edu-item">
+            <strong>Junior High School</strong><br>
+            Holy Cross College of Pampanga
+          </div>
+          <div class="edu-item">
+            <strong>Senior High School</strong><br>
+            Holy Cross College of Pampanga
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Languages I Use</h3>
+        <div class="languages">
+          <div class="lang-item">
+            <img src="images/python.jpg" alt="Python">
+          </div>
+          <div class="lang-item">
+            <img src="images/html.jpg" alt="HTML/CSS">
+          </div>
+          <div class="lang-item">
+            <img src="images/java.jpg" alt="Java">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <a href="MIDTERM/MT1/index.html" target="_blank" class="project-card">
+          <h4>MT1: Resume</h4>
+          <p>Personal resume website showcasing skills and experience.</p>
+        </a>
+        <a href="MIDTERM/MT2/index.html" target="_blank" class="project-card">
+          <h4>MT2: List</h4>
+          <p>Interactive list implementation with modern design.</p>
+        </a>
+        <a href="MIDTERM/MT3/req.html" target="_blank" class="project-card">
+          <h4>MT3: Proposal</h4>
+          <p>Project proposal with detailed requirements and specifications.</p>
+        </a>
+        <a href="MIDTERM/MT4/map.html" target="_blank" class="project-card">
+          <h4>MT4: Map</h4>
+          <p>Interactive map application with location features.</p>
+        </a>
+        <a href="MIDTERM/MT5/css.htm" target="_blank" class="project-card">
+          <h4>MT5: CSS</h4>
+          <p>CSS styling showcase with modern techniques.</p>
+        </a>
+        <a href="MIDTERM/MT6/display.html" target="_blank" class="project-card">
+          <h4>MT6: Display</h4>
+          <p>Display properties and layout demonstrations.</p>
+        </a>
+        <a href="MIDTERM/MT7/semantic.html" target="_blank" class="project-card">
+          <h4>MT7: Semantic</h4>
+          <p>Semantic HTML structure and accessibility focus.</p>
+        </a>
+        <a href="MIDTERM/MT8/analysis.html" target="_blank" class="project-card">
+          <h4>MT8: Analysis</h4>
+          <p>Data analysis and visualization project.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="final-projects" class="section">
+      <h2>Final Projects</h2>
+      <div class="projects-grid">
+        <a href="FINALS/FLT1/position.html" target="_blank" class="project-card">
+          <h4>LT1: position</h4>
+          <p>Positioning techniques in CSS.</p>
+        </a>
+        <a href="FINALS/FLT2/flex.html" target="_blank" class="project-card">
+          <h4>LT2: flex</h4>
+          <p>Flexbox layout techniques.</p>
+        </a>
+        <a href="FINALS/FLT3/bootstrap.html" target="_blank" class="project-card">
+          <h4>LT3: bootstrap</h4>
+          <p>Bootstrap framework usage and customization.</p>
+        </a>
+        <a href="https://pondoph.vercel.app/" target="_blank" class="project-card">
+          <h4>Pondo App</h4>
+          <p>Here's our web application.</p>
+        </a>
+        <a href="images/docpondo.mp4" target="_blank" class="project-card">
+          <h4>Pondo Video</h4>
+          <p>Here's our App Documentation.</p>
+        </a>
+        <a href="images/data.png" target="_blank" class="project-card">
+          <h4>Data Base</h4>
+          <p>Here's our Data Base.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>More About Me</h2>
+
+      <div class="card">
+        <h3>Hobbies</h3>
+        <div class="list-grid">
+          <div class="list-item">🏍️ Riding Motorcycle</div>
+          <div class="list-item">📺 Watching Anime</div>
+          <div class="list-item">👨‍👩‍👧‍👦 Spending time with family</div>
+          <div class="list-item">👥 Spending time with friends</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Fun Facts</h3>
+        <div class="list-grid">
+          <div class="list-item">I can solve most problems I face</div>
+          <div class="list-item">I am a perfectionist in design details</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Skills</h3>
+        <div class="list-grid">
+          <div class="list-item">🔄 Multi Tasking</div>
+          <div class="list-item">⏰ Time Management</div>
+          <div class="list-item">🔧 Flexibility</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card">
+        <p style="text-align: center; margin-bottom: 20px;">
+          <strong>Email:</strong> levinarjhonpangilinan317@gmail.com<br>
+          <strong>Phone:</strong> +639626940128
+        </p>
+        <div class="contact-links">
+          <a href="#" class="contact-link">
+            <img src="images/fb.jpg" alt="Facebook">
+          </a>
+          <a href="#" class="contact-link">
+            <img src="images/ig.jpg" alt="Instagram">
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+</body>
+</html>

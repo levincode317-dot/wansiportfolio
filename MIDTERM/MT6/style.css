@@ -1,0 +1,112 @@
+   <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            justify-content: center;
+        }
+
+        .container {
+            width: 500px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        fieldset {
+            width: 400px;
+            border-radius: 50px;
+            margin: 10px;
+        }
+
+        .block-input {
+            display: block;   
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+   
+        .inline-text {
+            display: inline-block;
+            vertical-align: middle;
+            width: 300px;
+        }
+
+        .inline-btn {
+            display: inline-block;
+            vertical-align: middle;
+            padding: 5px 10px;
+            margin-left: 5px;
+        }
+
+        .google-logo {
+            display: block;
+            width: 250px;
+        }
+
+        .google-search {
+            padding: 8px;
+            width: 440px;
+            border-radius: 50px;
+            border: 1px solid black;
+        }
+        
+        .signup input {
+            display: block;
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        .signup button {
+            width: 520px;
+            padding: 10px;
+            background: royalblue;
+            color: white;
+            border: none;
+        }
+
+        .signup button:hover {
+            background-color: rgb(87, 107, 167);
+        }
+        
+        .signup button:active{
+            color: black;
+        }
+
+        .ride input {
+            display: block;
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        .ride    button {
+            padding: 8px 15px;
+            margin-right: 5px;
+            border: none;
+        }
+
+        .black-btn {
+            background: rgb(9, 10, 11);
+            color: white;
+        }
+
+        .gray-btn {
+            background: rgb(201, 185, 185);
+        }
+
+        .black-btn:hover {
+            background-color: rgb(50, 54, 58);
+            
+        }
+        .black-btn:active{
+            color:rgb(121, 117, 130);
+        }
+
+        .gray-btn:hover {
+            background: rgb(142, 136, 136);
+        }
+
+        .gray-btn:active{
+            color: rgb(220, 206, 206);
+        }
+    </style>
